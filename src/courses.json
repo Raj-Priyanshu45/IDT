@@ -1,0 +1,140 @@
+[
+  {
+    "id": "seeing",
+    "title": "Ways of seeing",
+    "subject": "Visual literacy",
+    "description": "Explore how shape, contrast and spacing guide your eye through an image.",
+    "lessons": [
+      {
+        "id": "focal-point",
+        "title": "Finding a focal point",
+        "duration": 15.065,
+        "cues": [
+          {
+            "at": 0,
+            "text": "A focal point is the part of an image you notice first."
+          },
+          {
+            "at": 3.415,
+            "text": "In our diagram, one dark circle sits among pale squares. Its shape and shade draw your eye."
+          },
+          {
+            "at": 9.38,
+            "text": "Look at a poster nearby. Name the first thing you notice and one detail that drew you there."
+          }
+        ]
+      },
+      {
+        "id": "grouping",
+        "title": "Grouping with space",
+        "duration": 16.475,
+        "cues": [
+          {
+            "at": 0,
+            "text": "Space can tell us which objects belong together."
+          },
+          {
+            "at": 3.57,
+            "text": "The diagram shows two clusters of squares. The large gap between them makes the clusters look like separate groups."
+          },
+          {
+            "at": 10.165,
+            "text": "Try moving two items on your desk closer together. Notice how the gap changes the way you group them."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "words",
+    "title": "Words that work",
+    "subject": "Communication",
+    "description": "Practise choosing familiar words and writing instructions that are easy to follow.",
+    "lessons": [
+      {
+        "id": "familiar-words",
+        "title": "Choosing familiar words",
+        "duration": 17.06,
+        "cues": [
+          {
+            "at": 0,
+            "text": "A familiar word helps a reader understand an idea on the first try."
+          },
+          {
+            "at": 4.385,
+            "text": "For example, you can say use instead of utilise. The meaning stays the same and the sentence gets shorter."
+          },
+          {
+            "at": 10.855,
+            "text": "Choose a word in a notice or an email. Try replacing it with a word you would use in conversation."
+          }
+        ]
+      },
+      {
+        "id": "instructions",
+        "title": "Writing useful instructions",
+        "duration": 15.375,
+        "cues": [
+          {
+            "at": 0,
+            "text": "Give one action at a time when you write instructions."
+          },
+          {
+            "at": 3.305,
+            "text": "For example, open the lesson, then choose Play. The reader can follow one step before looking for the next."
+          },
+          {
+            "at": 10.095,
+            "text": "Write two steps for a task you know. Begin each step with a verb that names the action."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "landscape",
+    "title": "Reading the landscape",
+    "subject": "Geography",
+    "description": "Trace the path of a river and discover how moving water shapes the land around it.",
+    "lessons": [
+      {
+        "id": "river",
+        "title": "Following a river",
+        "duration": 15.12,
+        "cues": [
+          {
+            "at": 0,
+            "text": "A river generally flows from higher ground toward lower ground."
+          },
+          {
+            "at": 4.05,
+            "text": "Our map shows a river starting in the hills, bending across a plain and reaching the coast."
+          },
+          {
+            "at": 9.695,
+            "text": "Trace the river from its source to its mouth. Each bend is part of the same connected waterway."
+          }
+        ]
+      },
+      {
+        "id": "floodplain",
+        "title": "Spotting a floodplain",
+        "duration": 17.54,
+        "cues": [
+          {
+            "at": 0,
+            "text": "A floodplain is a low, flat area beside a river that can fill with water."
+          },
+          {
+            "at": 4.685,
+            "text": "The pale green area on our map follows both sides of a winding river. When the water rises, it can spread across that land."
+          },
+          {
+            "at": 12.465,
+            "text": "Find a bend in the river. Think about where the water might go after several days of heavy rain."
+          }
+        ]
+      }
+    ]
+  }
+]
